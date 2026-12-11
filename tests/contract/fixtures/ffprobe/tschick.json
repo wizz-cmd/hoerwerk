@@ -1,0 +1,666 @@
+{
+ "chapters": [
+  {
+   "end": 393160,
+   "end_time": "393.160000",
+   "id": 0,
+   "start": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "title": "Kapitel 1"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 570770,
+   "end_time": "570.770000",
+   "id": 1,
+   "start": 393160,
+   "start_time": "393.160000",
+   "tags": {
+    "title": "Kapitel 2"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 712110,
+   "end_time": "712.110000",
+   "id": 2,
+   "start": 570770,
+   "start_time": "570.770000",
+   "tags": {
+    "title": "Kapitel 3"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 982552,
+   "end_time": "982.552000",
+   "id": 3,
+   "start": 712110,
+   "start_time": "712.110000",
+   "tags": {
+    "title": "Kapitel 4"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 1175975,
+   "end_time": "1175.975000",
+   "id": 4,
+   "start": 982552,
+   "start_time": "982.552000",
+   "tags": {
+    "title": "Kapitel 5"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 1823440,
+   "end_time": "1823.440000",
+   "id": 5,
+   "start": 1175975,
+   "start_time": "1175.975000",
+   "tags": {
+    "title": "Kapitel 6"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 2039919,
+   "end_time": "2039.919000",
+   "id": 6,
+   "start": 1823440,
+   "start_time": "1823.440000",
+   "tags": {
+    "title": "Kapitel 7"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 2385688,
+   "end_time": "2385.688000",
+   "id": 7,
+   "start": 2039919,
+   "start_time": "2039.919000",
+   "tags": {
+    "title": "Kapitel 8"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 3081660,
+   "end_time": "3081.660000",
+   "id": 8,
+   "start": 2385688,
+   "start_time": "2385.688000",
+   "tags": {
+    "title": "Kapitel 9"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 3297071,
+   "end_time": "3297.071000",
+   "id": 9,
+   "start": 3081660,
+   "start_time": "3081.660000",
+   "tags": {
+    "title": "Kapitel 10"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 3545037,
+   "end_time": "3545.037000",
+   "id": 10,
+   "start": 3297071,
+   "start_time": "3297.071000",
+   "tags": {
+    "title": "Kapitel 11"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 4036905,
+   "end_time": "4036.905000",
+   "id": 11,
+   "start": 3545037,
+   "start_time": "3545.037000",
+   "tags": {
+    "title": "Kapitel 12"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 4317913,
+   "end_time": "4317.913000",
+   "id": 12,
+   "start": 4036905,
+   "start_time": "4036.905000",
+   "tags": {
+    "title": "Kapitel 13"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 4750176,
+   "end_time": "4750.176000",
+   "id": 13,
+   "start": 4317913,
+   "start_time": "4317.913000",
+   "tags": {
+    "title": "Kapitel 14"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 5132678,
+   "end_time": "5132.678000",
+   "id": 14,
+   "start": 4750176,
+   "start_time": "4750.176000",
+   "tags": {
+    "title": "Kapitel 15"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 5326774,
+   "end_time": "5326.774000",
+   "id": 15,
+   "start": 5132678,
+   "start_time": "5132.678000",
+   "tags": {
+    "title": "Kapitel 16"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 5840608,
+   "end_time": "5840.608000",
+   "id": 16,
+   "start": 5326774,
+   "start_time": "5326.774000",
+   "tags": {
+    "title": "Kapitel 17"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 6248768,
+   "end_time": "6248.768000",
+   "id": 17,
+   "start": 5840608,
+   "start_time": "5840.608000",
+   "tags": {
+    "title": "Kapitel 18"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 6679382,
+   "end_time": "6679.382000",
+   "id": 18,
+   "start": 6248768,
+   "start_time": "6248.768000",
+   "tags": {
+    "title": "Kapitel 19"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 6868764,
+   "end_time": "6868.764000",
+   "id": 19,
+   "start": 6679382,
+   "start_time": "6679.382000",
+   "tags": {
+    "title": "Kapitel 20"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 7361794,
+   "end_time": "7361.794000",
+   "id": 20,
+   "start": 6868764,
+   "start_time": "6868.764000",
+   "tags": {
+    "title": "Kapitel 21"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 7566153,
+   "end_time": "7566.153000",
+   "id": 21,
+   "start": 7361794,
+   "start_time": "7361.794000",
+   "tags": {
+    "title": "Kapitel 22"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 7755952,
+   "end_time": "7755.952000",
+   "id": 22,
+   "start": 7566153,
+   "start_time": "7566.153000",
+   "tags": {
+    "title": "Kapitel 23"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 8293262,
+   "end_time": "8293.262000",
+   "id": 23,
+   "start": 7755952,
+   "start_time": "7755.952000",
+   "tags": {
+    "title": "Kapitel 24"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 8424966,
+   "end_time": "8424.966000",
+   "id": 24,
+   "start": 8293262,
+   "start_time": "8293.262000",
+   "tags": {
+    "title": "Kapitel 25"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 9061796,
+   "end_time": "9061.796000",
+   "id": 25,
+   "start": 8424966,
+   "start_time": "8424.966000",
+   "tags": {
+    "title": "Kapitel 26"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 9398857,
+   "end_time": "9398.857000",
+   "id": 26,
+   "start": 9061796,
+   "start_time": "9061.796000",
+   "tags": {
+    "title": "Kapitel 27"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 9776390,
+   "end_time": "9776.390000",
+   "id": 27,
+   "start": 9398857,
+   "start_time": "9398.857000",
+   "tags": {
+    "title": "Kapitel 28"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 10021663,
+   "end_time": "10021.663000",
+   "id": 28,
+   "start": 9776390,
+   "start_time": "9776.390000",
+   "tags": {
+    "title": "Kapitel 29"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 10601419,
+   "end_time": "10601.419000",
+   "id": 29,
+   "start": 10021663,
+   "start_time": "10021.663000",
+   "tags": {
+    "title": "Kapitel 30"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 10841629,
+   "end_time": "10841.629000",
+   "id": 30,
+   "start": 10601419,
+   "start_time": "10601.419000",
+   "tags": {
+    "title": "Kapitel 31"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 11102552,
+   "end_time": "11102.552000",
+   "id": 31,
+   "start": 10841629,
+   "start_time": "10841.629000",
+   "tags": {
+    "title": "Kapitel 32"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 11456888,
+   "end_time": "11456.888000",
+   "id": 32,
+   "start": 11102552,
+   "start_time": "11102.552000",
+   "tags": {
+    "title": "Kapitel 33"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 11760930,
+   "end_time": "11760.930000",
+   "id": 33,
+   "start": 11456888,
+   "start_time": "11456.888000",
+   "tags": {
+    "title": "Kapitel 34"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 12136327,
+   "end_time": "12136.327000",
+   "id": 34,
+   "start": 11760930,
+   "start_time": "11760.930000",
+   "tags": {
+    "title": "Kapitel 35"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 12426577,
+   "end_time": "12426.577000",
+   "id": 35,
+   "start": 12136327,
+   "start_time": "12136.327000",
+   "tags": {
+    "title": "Kapitel 36"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 13042625,
+   "end_time": "13042.625000",
+   "id": 36,
+   "start": 12426577,
+   "start_time": "12426.577000",
+   "tags": {
+    "title": "Kapitel 37"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 13418092,
+   "end_time": "13418.092000",
+   "id": 37,
+   "start": 13042625,
+   "start_time": "13042.625000",
+   "tags": {
+    "title": "Kapitel 38"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 13864983,
+   "end_time": "13864.983000",
+   "id": 38,
+   "start": 13418092,
+   "start_time": "13418.092000",
+   "tags": {
+    "title": "Kapitel 39"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 14441535,
+   "end_time": "14441.535000",
+   "id": 39,
+   "start": 13864983,
+   "start_time": "13864.983000",
+   "tags": {
+    "title": "Kapitel 40"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 14807156,
+   "end_time": "14807.156000",
+   "id": 40,
+   "start": 14441535,
+   "start_time": "14441.535000",
+   "tags": {
+    "title": "Kapitel 41"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 15315371,
+   "end_time": "15315.371000",
+   "id": 41,
+   "start": 14807156,
+   "start_time": "14807.156000",
+   "tags": {
+    "title": "Kapitel 42"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 15588693,
+   "end_time": "15588.693000",
+   "id": 42,
+   "start": 15315371,
+   "start_time": "15315.371000",
+   "tags": {
+    "title": "Kapitel 43"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 15767417,
+   "end_time": "15767.417000",
+   "id": 43,
+   "start": 15588693,
+   "start_time": "15588.693000",
+   "tags": {
+    "title": "Kapitel 44"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 16129115,
+   "end_time": "16129.115000",
+   "id": 44,
+   "start": 15767417,
+   "start_time": "15767.417000",
+   "tags": {
+    "title": "Kapitel 45"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 16496686,
+   "end_time": "16496.686000",
+   "id": 45,
+   "start": 16129115,
+   "start_time": "16129.115000",
+   "tags": {
+    "title": "Kapitel 46"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 17131915,
+   "end_time": "17131.915000",
+   "id": 46,
+   "start": 16496686,
+   "start_time": "16496.686000",
+   "tags": {
+    "title": "Kapitel 47"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 17327705,
+   "end_time": "17327.705000",
+   "id": 47,
+   "start": 17131915,
+   "start_time": "17131.915000",
+   "tags": {
+    "title": "Kapitel 48"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 17819045,
+   "end_time": "17819.045000",
+   "id": 48,
+   "start": 17327705,
+   "start_time": "17327.705000",
+   "tags": {
+    "title": "Kapitel 49"
+   },
+   "time_base": "1/1000"
+  }
+ ],
+ "format": {
+  "bit_rate": "126970",
+  "duration": "17819.045011",
+  "filename": "Tschick.m4b",
+  "format_long_name": "QuickTime / MOV",
+  "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+  "nb_programs": 0,
+  "nb_streams": 2,
+  "probe_score": 100,
+  "size": "282811016",
+  "start_time": "0.000000",
+  "tags": {
+   "album": "Tschick",
+   "album_artist": "Wolfgang Herrndorf",
+   "artist": "Wolfgang Herrndorf",
+   "asin": "B01HCYNGZ2",
+   "audible_asin": "B01HCYNGZ2",
+   "comment": "Maik, Sohn einer zerr��tteten, wohlhabenden Unternehmerfamilie, verbringt die Ferien allein am Pool der elterlichen Villa...",
+   "compatible_brands": "M4A isomiso2",
+   "copyright": "©2010 Rowohlt Berlin Verlag GmbH, Berlin (P)2011 Argon Verlag GmbH, Berlin",
+   "date": "2013",
+   "encoder": "Lavf62.3.100",
+   "genre": "Hörbuch",
+   "major_brand": "M4A ",
+   "minor_version": "512",
+   "title": "Tschick"
+  }
+ },
+ "streams": [
+  {
+   "avg_frame_rate": "0/0",
+   "bit_rate": "125588",
+   "bits_per_sample": 0,
+   "channel_layout": "stereo",
+   "channels": 2,
+   "codec_long_name": "AAC (Advanced Audio Coding)",
+   "codec_name": "aac",
+   "codec_tag": "0x6134706d",
+   "codec_tag_string": "mp4a",
+   "codec_type": "audio",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 1,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "17819.045011",
+   "duration_ts": 785819885,
+   "extradata_size": 2,
+   "id": "0x1",
+   "index": 0,
+   "initial_padding": 0,
+   "nb_frames": "767403",
+   "profile": "LC",
+   "r_frame_rate": "0/0",
+   "sample_fmt": "fltp",
+   "sample_rate": "44100",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "handler_name": "\u0019Apple Sound Media Handler",
+    "language": "eng",
+    "vendor_id": "[0][0][0][0]"
+   },
+   "time_base": "1/44100"
+  },
+  {
+   "avg_frame_rate": "0/0",
+   "codec_long_name": "binary data",
+   "codec_name": "bin_data",
+   "codec_tag": "0x74786574",
+   "codec_tag_string": "text",
+   "codec_type": "data",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 0,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "17819.045000",
+   "duration_ts": 17819045,
+   "extradata_size": 43,
+   "id": "0x2",
+   "index": 1,
+   "nb_frames": "49",
+   "r_frame_rate": "0/0",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "handler_name": "SubtitleHandler",
+    "language": "eng"
+   },
+   "time_base": "1/1000"
+  }
+ ]
+}

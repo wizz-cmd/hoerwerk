@@ -1,0 +1,24 @@
+[project]
+name = "hoerwerk"
+version = "0.1.0"
+description = "Hörbuch-Normalisierung: M4B, Kapitel, Ablage nach Sprache (RFC-180)"
+license = "AGPL-3.0-or-later"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+hoerwerk = "hoerwerk.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["hoerwerk*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: braucht /mnt/storage/chaptarr-spike und ffprobe"]

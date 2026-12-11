@@ -1,0 +1,33 @@
+# Example: hoerwerk next to Chaptarr and Audiobookshelf in one Compose project.
+# Adjust the host paths on the left and the user/group to the owner of your libraries.
+services:
+  hoerwerk:
+    image: ghcr.io/wizz-cmd/hoerwerk:latest
+    container_name: hoerwerk
+    restart: unless-stopped
+    user: "1000:1000"
+    environment:
+      CHAPTARR_URL: http://chaptarr:8789
+      CHAPTARR_API_KEY: ${CHAPTARR_API_KEY}
+      ABS_URL: http://audiobookshelf:80
+      ABS_API_KEY: ${ABS_API_KEY}
+      # Library key = folder path as Audiobookshelf sees it (for the targeted rescan).
+      HOERWERK_ABS_ORDNER: "audiobook=/audiobooks;hoerbuecher=/hoerbuecher"
+      HOERWERK_AUDNEXUS: live        # live | aus (off)
+      HOERWERK_TON: live             # Whisper language detection: live | aus (off)
+    volumes:
+      # Chaptarr's audiobook root, read-only, under the SAME path Chaptarr reports in its webhook.
+      - /data/chaptarr/audiobooks:/data/chaptarr/audiobooks:ro
+      - /data/library/english:/bib/audiobook      # English books
+      - /data/library/german:/bib/hoerbuecher     # German books
+      - /data/hoerwerk/review:/klaerung           # review cases (one folder per question)
+      - /data/hoerwerk/state:/zustand             # spool, answers, state
+      - /data/hoerwerk/metrics:/textfile          # must be writable; point it at node_exporter's textfile dir if you use one
+    # No published port needed: Chaptarr reaches http://hoerwerk:8080/hook/chaptarr on the Compose network.
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz', timeout=5)"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    stop_grace_period: 30s

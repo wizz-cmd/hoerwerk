@@ -1,0 +1,3 @@
+whisper_init_from_file_with_params_no_state: loading model from '/modell/ggml-base.bin'
+error: failed to read the frames of the audio data (Invalid argument)
+error: failed to read audio file '/tmp/s.wav'

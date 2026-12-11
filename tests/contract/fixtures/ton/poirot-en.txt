@@ -1,0 +1,4 @@
+whisper_init_from_file_with_params_no_state: loading model from '/modell/ggml-base.bin'
+whisper_model_load: n_langs       = 99
+main: processing '/tmp/s.wav' (480000 samples, 30.0 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = auto, task = transcribe, timestamps = 1 ...
+whisper_full_with_state: auto-detected language: en (p = 0.978797)

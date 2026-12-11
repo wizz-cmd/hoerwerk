@@ -1,0 +1,486 @@
+{
+ "chapters": [
+  {
+   "end": 20572,
+   "end_time": "20.572000",
+   "id": 0,
+   "start": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "title": "001"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 1533352,
+   "end_time": "1533.352000",
+   "id": 1,
+   "start": 20572,
+   "start_time": "20.572000",
+   "tags": {
+    "title": "002"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 3327140,
+   "end_time": "3327.140000",
+   "id": 2,
+   "start": 1533352,
+   "start_time": "1533.352000",
+   "tags": {
+    "title": "003"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 4208500,
+   "end_time": "4208.500000",
+   "id": 3,
+   "start": 3327140,
+   "start_time": "3327.140000",
+   "tags": {
+    "title": "004"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 5259087,
+   "end_time": "5259.087000",
+   "id": 4,
+   "start": 4208500,
+   "start_time": "4208.500000",
+   "tags": {
+    "title": "005"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 6426911,
+   "end_time": "6426.911000",
+   "id": 5,
+   "start": 5259087,
+   "start_time": "5259.087000",
+   "tags": {
+    "title": "006"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 8146558,
+   "end_time": "8146.558000",
+   "id": 6,
+   "start": 6426911,
+   "start_time": "6426.911000",
+   "tags": {
+    "title": "007"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 10091160,
+   "end_time": "10091.160000",
+   "id": 7,
+   "start": 8146558,
+   "start_time": "8146.558000",
+   "tags": {
+    "title": "008"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 11628808,
+   "end_time": "11628.808000",
+   "id": 8,
+   "start": 10091160,
+   "start_time": "10091.160000",
+   "tags": {
+    "title": "009"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 13411404,
+   "end_time": "13411.404000",
+   "id": 9,
+   "start": 11628808,
+   "start_time": "11628.808000",
+   "tags": {
+    "title": "010"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 14711071,
+   "end_time": "14711.071000",
+   "id": 10,
+   "start": 13411404,
+   "start_time": "13411.404000",
+   "tags": {
+    "title": "011"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 15803919,
+   "end_time": "15803.919000",
+   "id": 11,
+   "start": 14711071,
+   "start_time": "14711.071000",
+   "tags": {
+    "title": "012"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 17239794,
+   "end_time": "17239.794000",
+   "id": 12,
+   "start": 15803919,
+   "start_time": "15803.919000",
+   "tags": {
+    "title": "013"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 18421736,
+   "end_time": "18421.736000",
+   "id": 13,
+   "start": 17239794,
+   "start_time": "17239.794000",
+   "tags": {
+    "title": "014"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 20217080,
+   "end_time": "20217.080000",
+   "id": 14,
+   "start": 18421736,
+   "start_time": "18421.736000",
+   "tags": {
+    "title": "015"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 21934288,
+   "end_time": "21934.288000",
+   "id": 15,
+   "start": 20217080,
+   "start_time": "20217.080000",
+   "tags": {
+    "title": "016"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 22904674,
+   "end_time": "22904.674000",
+   "id": 16,
+   "start": 21934288,
+   "start_time": "21934.288000",
+   "tags": {
+    "title": "017"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 25024795,
+   "end_time": "25024.795000",
+   "id": 17,
+   "start": 22904674,
+   "start_time": "22904.674000",
+   "tags": {
+    "title": "018"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 26879001,
+   "end_time": "26879.001000",
+   "id": 18,
+   "start": 25024795,
+   "start_time": "25024.795000",
+   "tags": {
+    "title": "019"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 29184626,
+   "end_time": "29184.626000",
+   "id": 19,
+   "start": 26879001,
+   "start_time": "26879.001000",
+   "tags": {
+    "title": "020"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 31300336,
+   "end_time": "31300.336000",
+   "id": 20,
+   "start": 29184626,
+   "start_time": "29184.626000",
+   "tags": {
+    "title": "021"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 33367817,
+   "end_time": "33367.817000",
+   "id": 21,
+   "start": 31300336,
+   "start_time": "31300.336000",
+   "tags": {
+    "title": "022"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 35298348,
+   "end_time": "35298.348000",
+   "id": 22,
+   "start": 33367817,
+   "start_time": "33367.817000",
+   "tags": {
+    "title": "023"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 36538363,
+   "end_time": "36538.363000",
+   "id": 23,
+   "start": 35298348,
+   "start_time": "35298.348000",
+   "tags": {
+    "title": "024"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 38288103,
+   "end_time": "38288.103000",
+   "id": 24,
+   "start": 36538363,
+   "start_time": "36538.363000",
+   "tags": {
+    "title": "025"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 39445571,
+   "end_time": "39445.571000",
+   "id": 25,
+   "start": 38288103,
+   "start_time": "38288.103000",
+   "tags": {
+    "title": "026"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 41013730,
+   "end_time": "41013.730000",
+   "id": 26,
+   "start": 39445571,
+   "start_time": "39445.571000",
+   "tags": {
+    "title": "027"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 412953658050,
+   "end_time": "41295.365805",
+   "id": 27,
+   "start": 410137300000,
+   "start_time": "41013.730000",
+   "tags": {
+    "title": "028"
+   },
+   "time_base": "1/10000000"
+  }
+ ],
+ "format": {
+  "bit_rate": "126998",
+  "duration": "41295.365805",
+  "filename": "Carls Doomsday Scenario (Dungeon Crawler Carl 02) by Matt Dinniman (Audiobook)(Fiction).m4b",
+  "format_long_name": "QuickTime / MOV",
+  "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+  "nb_programs": 0,
+  "nb_streams": 3,
+  "probe_score": 100,
+  "size": "655555491",
+  "start_time": "0.000000",
+  "tags": {
+   "album": "Dungeon Crawler Carl, Book 2 - Carl's Doomsday Scenario",
+   "artist": "Matt Dinniman",
+   "comment": "The ratings and views are off the chart. The fans just can't get enough. The dungeon gets more dangerous each day. But in a grinder designed to chew up and spit out crawlers by the millions, Carl and Princess Donut need to work harder than ever just to s",
+   "compatible_brands": "isomiso2mp41",
+   "composer": "Jeff Hays",
+   "date": "2021",
+   "description": "The ratings and views are off the chart. The fans just can't get enough. The dungeon gets more dangerous each day. But in a grinder designed to chew up and spit out crawlers by the millions, Carl and Princess Donut need to work harder than ever just to survive. They call it the Over City. A sprawling, once-thriving metropolis devastated by a mysterious calamity. But these streets are far from abandoned. An undead circus trawls the ruins. Murdered prostitutes rain from the sky. An ancient spell is finally ready to reveal its dark purpose.",
+   "encoder": "inAudible 1.97",
+   "genre": "SciFi",
+   "major_brand": "isom",
+   "minor_version": "512",
+   "title": "Carl's Doomsday Scenario"
+  }
+ },
+ "streams": [
+  {
+   "avg_frame_rate": "0/0",
+   "bit_rate": "125589",
+   "bits_per_sample": 0,
+   "channel_layout": "stereo",
+   "channels": 2,
+   "codec_long_name": "AAC (Advanced Audio Coding)",
+   "codec_name": "aac",
+   "codec_tag": "0x6134706d",
+   "codec_tag_string": "mp4a",
+   "codec_type": "audio",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 1,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "41295.365805",
+   "duration_ts": 1821125632,
+   "extradata_size": 2,
+   "id": "0x1",
+   "index": 0,
+   "initial_padding": 0,
+   "nb_frames": "1778443",
+   "profile": "LC",
+   "r_frame_rate": "0/0",
+   "sample_fmt": "fltp",
+   "sample_rate": "44100",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "handler_name": "SoundHandler",
+    "language": "und",
+    "vendor_id": "[0][0][0][0]"
+   },
+   "time_base": "1/44100"
+  },
+  {
+   "avg_frame_rate": "0/0",
+   "codec_long_name": "binary data",
+   "codec_name": "bin_data",
+   "codec_tag": "0x74786574",
+   "codec_tag_string": "text",
+   "codec_type": "data",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 0,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "41013.730000",
+   "duration_ts": 41013730,
+   "extradata_size": 43,
+   "id": "0x2",
+   "index": 1,
+   "nb_frames": "28",
+   "r_frame_rate": "0/0",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "handler_name": "SubtitleHandler",
+    "language": "eng"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "avg_frame_rate": "0/0",
+   "bits_per_raw_sample": "8",
+   "chroma_location": "center",
+   "closed_captions": 0,
+   "codec_long_name": "Motion JPEG",
+   "codec_name": "mjpeg",
+   "codec_tag": "0x0000",
+   "codec_tag_string": "[0][0][0][0]",
+   "codec_type": "video",
+   "coded_height": 500,
+   "coded_width": 500,
+   "color_range": "pc",
+   "color_space": "bt470bg",
+   "display_aspect_ratio": "1:1",
+   "disposition": {
+    "attached_pic": 1,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 0,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "41295.365800",
+   "duration_ts": 3716582922,
+   "film_grain": 0,
+   "has_b_frames": 0,
+   "height": 500,
+   "id": "0x0",
+   "index": 2,
+   "level": -99,
+   "pix_fmt": "yuvj420p",
+   "profile": "Baseline",
+   "r_frame_rate": "90000/1",
+   "refs": 1,
+   "sample_aspect_ratio": "1:1",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "time_base": "1/90000",
+   "width": 500
+  }
+ ]
+}

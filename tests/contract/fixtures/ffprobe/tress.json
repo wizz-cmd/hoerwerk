@@ -1,0 +1,1041 @@
+{
+ "chapters": [
+  {
+   "end": 20967,
+   "end_time": "20.967000",
+   "id": 0,
+   "start": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "title": "Opening Credits"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 29488,
+   "end_time": "29.488000",
+   "id": 1,
+   "start": 20967,
+   "start_time": "20.967000",
+   "tags": {
+    "title": "Dedication"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 32488,
+   "end_time": "32.488000",
+   "id": 2,
+   "start": 29488,
+   "start_time": "29.488000",
+   "tags": {
+    "title": "Part 1"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 467857,
+   "end_time": "467.857000",
+   "id": 3,
+   "start": 32488,
+   "start_time": "32.488000",
+   "tags": {
+    "title": "Chapter 01 - The Girl"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 1556571,
+   "end_time": "1556.571000",
+   "id": 4,
+   "start": 467857,
+   "start_time": "467.857000",
+   "tags": {
+    "title": "Chapter 02 - The Groundskeeper"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 1893376,
+   "end_time": "1893.376000",
+   "id": 5,
+   "start": 1556571,
+   "start_time": "1556.571000",
+   "tags": {
+    "title": "Chapter 03 - The Duke"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 2720192,
+   "end_time": "2720.192000",
+   "id": 6,
+   "start": 1893376,
+   "start_time": "1893.376000",
+   "tags": {
+    "title": "Chapter 04 - The Son"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 3419112,
+   "end_time": "3419.112000",
+   "id": 7,
+   "start": 2720192,
+   "start_time": "2720.192000",
+   "tags": {
+    "title": "Chapter 05 - The Bride"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 3422112,
+   "end_time": "3422.112000",
+   "id": 8,
+   "start": 3419112,
+   "start_time": "3419.112000",
+   "tags": {
+    "title": "Part 2"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 4057498,
+   "end_time": "4057.498000",
+   "id": 9,
+   "start": 3422112,
+   "start_time": "3422.112000",
+   "tags": {
+    "title": "Chapter 06 - The Inspector"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 4596200,
+   "end_time": "4596.200000",
+   "id": 10,
+   "start": 4057498,
+   "start_time": "4057.498000",
+   "tags": {
+    "title": "Chapter 07 - The Father"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 5067611,
+   "end_time": "5067.611000",
+   "id": 11,
+   "start": 4596200,
+   "start_time": "4596.200000",
+   "tags": {
+    "title": "Chapter 08 - The Stowaway"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 5587180,
+   "end_time": "5587.180000",
+   "id": 12,
+   "start": 5067611,
+   "start_time": "5067.611000",
+   "tags": {
+    "title": "Chapter 09 - The Rat"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 5990696,
+   "end_time": "5990.696000",
+   "id": 13,
+   "start": 5587180,
+   "start_time": "5587.180000",
+   "tags": {
+    "title": "Chapter 10 - The Sprouter"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 6453237,
+   "end_time": "6453.237000",
+   "id": 14,
+   "start": 5990696,
+   "start_time": "5990.696000",
+   "tags": {
+    "title": "Chapter 11 - The Thief"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 7234727,
+   "end_time": "7234.727000",
+   "id": 15,
+   "start": 6453237,
+   "start_time": "6453.237000",
+   "tags": {
+    "title": "Chapter 12 - The Crow"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 7237727,
+   "end_time": "7237.727000",
+   "id": 16,
+   "start": 7234727,
+   "start_time": "7234.727000",
+   "tags": {
+    "title": "Part 3"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 7798693,
+   "end_time": "7798.693000",
+   "id": 17,
+   "start": 7237727,
+   "start_time": "7237.727000",
+   "tags": {
+    "title": "Chapter 13 - The Cabin Boy"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 8434664,
+   "end_time": "8434.664000",
+   "id": 18,
+   "start": 7798693,
+   "start_time": "7798.693000",
+   "tags": {
+    "title": "Chapter 14 - The Dougs"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 8985580,
+   "end_time": "8985.580000",
+   "id": 19,
+   "start": 8434664,
+   "start_time": "8434.664000",
+   "tags": {
+    "title": "Chapter 15 - The Quartermaster"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 9484762,
+   "end_time": "9484.762000",
+   "id": 20,
+   "start": 8985580,
+   "start_time": "8985.580000",
+   "tags": {
+    "title": "Chapter 16 - The Corpse"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 10213032,
+   "end_time": "10213.032000",
+   "id": 21,
+   "start": 9484762,
+   "start_time": "9484.762000",
+   "tags": {
+    "title": "Chapter 17 - The Carpenter"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 10830543,
+   "end_time": "10830.543000",
+   "id": 22,
+   "start": 10213032,
+   "start_time": "10213.032000",
+   "tags": {
+    "title": "Chapter 18 - The Other Corpse"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 11399687,
+   "end_time": "11399.687000",
+   "id": 23,
+   "start": 10830543,
+   "start_time": "10830.543000",
+   "tags": {
+    "title": "Chapter 19 - The Cannonmaster"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 12374112,
+   "end_time": "12374.112000",
+   "id": 24,
+   "start": 11399687,
+   "start_time": "11399.687000",
+   "tags": {
+    "title": "Chapter 20 - The Helmswoman"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 13252290,
+   "end_time": "13252.290000",
+   "id": 25,
+   "start": 12374112,
+   "start_time": "12374.112000",
+   "tags": {
+    "title": "Chapter 21 - The Pirate"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 13255290,
+   "end_time": "13255.290000",
+   "id": 26,
+   "start": 13252290,
+   "start_time": "13252.290000",
+   "tags": {
+    "title": "Part 4"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 14110894,
+   "end_time": "14110.894000",
+   "id": 27,
+   "start": 13255290,
+   "start_time": "13255.290000",
+   "tags": {
+    "title": "Chapter 22 - The Idiot"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 15041201,
+   "end_time": "15041.201000",
+   "id": 28,
+   "start": 14110894,
+   "start_time": "14110.894000",
+   "tags": {
+    "title": "Chapter 23 - The Assistant Cannonmaster"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 16009751,
+   "end_time": "16009.751000",
+   "id": 29,
+   "start": 15041201,
+   "start_time": "15041.201000",
+   "tags": {
+    "title": "Chapter 24 - The Cursed Man"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 16489335,
+   "end_time": "16489.335000",
+   "id": 30,
+   "start": 16009751,
+   "start_time": "16009.751000",
+   "tags": {
+    "title": "Chapter 25 - The Prey"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 17150592,
+   "end_time": "17150.592000",
+   "id": 31,
+   "start": 16489335,
+   "start_time": "16489.335000",
+   "tags": {
+    "title": "Chapter 26 - The Sharpshooter"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 17598504,
+   "end_time": "17598.504000",
+   "id": 32,
+   "start": 17150592,
+   "start_time": "17150.592000",
+   "tags": {
+    "title": "Chapter 27 - The Spore Eater"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 18556582,
+   "end_time": "18556.582000",
+   "id": 33,
+   "start": 17598504,
+   "start_time": "17598.504000",
+   "tags": {
+    "title": "Chapter 28 - The Extra Good Listener"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 19002521,
+   "end_time": "19002.521000",
+   "id": 34,
+   "start": 18556582,
+   "start_time": "18556.582000",
+   "tags": {
+    "title": "Chapter 29 - The Familiar"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 19771589,
+   "end_time": "19771.589000",
+   "id": 35,
+   "start": 19002521,
+   "start_time": "19002.521000",
+   "tags": {
+    "title": "Chapter 30 - The King's Mask"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 20680046,
+   "end_time": "20680.046000",
+   "id": 36,
+   "start": 19771589,
+   "start_time": "19771.589000",
+   "tags": {
+    "title": "Chapter 31 - The Midnight Essence"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 21425197,
+   "end_time": "21425.197000",
+   "id": 37,
+   "start": 20680046,
+   "start_time": "20680.046000",
+   "tags": {
+    "title": "Chapter 32 - The Liberator"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 21950548,
+   "end_time": "21950.548000",
+   "id": 38,
+   "start": 21425197,
+   "start_time": "21425.197000",
+   "tags": {
+    "title": "Chapter 33 - The Liar"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 22683276,
+   "end_time": "22683.276000",
+   "id": 39,
+   "start": 21950548,
+   "start_time": "21950.548000",
+   "tags": {
+    "title": "Chapter 34 - The Tosher"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 22686276,
+   "end_time": "22686.276000",
+   "id": 40,
+   "start": 22683276,
+   "start_time": "22683.276000",
+   "tags": {
+    "title": "Part 5"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 23518404,
+   "end_time": "23518.404000",
+   "id": 41,
+   "start": 22686276,
+   "start_time": "22686.276000",
+   "tags": {
+    "title": "Chapter 35 - The Lover of Tea"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 24133430,
+   "end_time": "24133.430000",
+   "id": 42,
+   "start": 23518404,
+   "start_time": "23518.404000",
+   "tags": {
+    "title": "Chapter 36 - The Explorer"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 24879556,
+   "end_time": "24879.556000",
+   "id": 43,
+   "start": 24133430,
+   "start_time": "24133.430000",
+   "tags": {
+    "title": "Chapter 37 - The Scholar"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 25668430,
+   "end_time": "25668.430000",
+   "id": 44,
+   "start": 24879556,
+   "start_time": "24879.556000",
+   "tags": {
+    "title": "Chapter 38 - The Apprentice"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 26344293,
+   "end_time": "26344.293000",
+   "id": 45,
+   "start": 25668430,
+   "start_time": "25668.430000",
+   "tags": {
+    "title": "Chapter 39 - The Chicken Keeper"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 27138322,
+   "end_time": "27138.322000",
+   "id": 46,
+   "start": 26344293,
+   "start_time": "26344.293000",
+   "tags": {
+    "title": "Chapter 40 - The Chef"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 27902699,
+   "end_time": "27902.699000",
+   "id": 47,
+   "start": 27138322,
+   "start_time": "27138.322000",
+   "tags": {
+    "title": "Chapter 41 - The Philosopher"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 28546820,
+   "end_time": "28546.820000",
+   "id": 48,
+   "start": 27902699,
+   "start_time": "27902.699000",
+   "tags": {
+    "title": "Chapter 42 - The Guide"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 29046954,
+   "end_time": "29046.954000",
+   "id": 49,
+   "start": 28546820,
+   "start_time": "28546.820000",
+   "tags": {
+    "title": "Chapter 43 - The Musician"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 29671222,
+   "end_time": "29671.222000",
+   "id": 50,
+   "start": 29046954,
+   "start_time": "29046.954000",
+   "tags": {
+    "title": "Chapter 44 - The Fallen"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 30349987,
+   "end_time": "30349.987000",
+   "id": 51,
+   "start": 29671222,
+   "start_time": "29671.222000",
+   "tags": {
+    "title": "Chapter 45 - The Protector"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 30947993,
+   "end_time": "30947.993000",
+   "id": 52,
+   "start": 30349987,
+   "start_time": "30349.987000",
+   "tags": {
+    "title": "Chapter 46 - The Informant"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 31534900,
+   "end_time": "31534.900000",
+   "id": 53,
+   "start": 30947993,
+   "start_time": "30947.993000",
+   "tags": {
+    "title": "Chapter 47 - The Poet"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 32375137,
+   "end_time": "32375.137000",
+   "id": 54,
+   "start": 31534900,
+   "start_time": "31534.900000",
+   "tags": {
+    "title": "Chapter 48 - The Nightmare"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 32779187,
+   "end_time": "32779.187000",
+   "id": 55,
+   "start": 32375137,
+   "start_time": "32375.137000",
+   "tags": {
+    "title": "Chapter 49 - The Martyr"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 33647195,
+   "end_time": "33647.195000",
+   "id": 56,
+   "start": 32779187,
+   "start_time": "32779.187000",
+   "tags": {
+    "title": "Chapter 50 - The Murderer"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 34136973,
+   "end_time": "34136.973000",
+   "id": 57,
+   "start": 33647195,
+   "start_time": "33647.195000",
+   "tags": {
+    "title": "Chapter 51 - The Dragon"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 34814345,
+   "end_time": "34814.345000",
+   "id": 58,
+   "start": 34136973,
+   "start_time": "34136.973000",
+   "tags": {
+    "title": "Chapter 52 - The Sacrifice"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 35125840,
+   "end_time": "35125.840000",
+   "id": 59,
+   "start": 34814345,
+   "start_time": "34814.345000",
+   "tags": {
+    "title": "Chapter 53 - The Survivor"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 35128840,
+   "end_time": "35128.840000",
+   "id": 60,
+   "start": 35125840,
+   "start_time": "35125.840000",
+   "tags": {
+    "title": "Part 6"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 36138044,
+   "end_time": "36138.044000",
+   "id": 61,
+   "start": 35128840,
+   "start_time": "35128.840000",
+   "tags": {
+    "title": "Chapter 54 - The Valet"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 36720841,
+   "end_time": "36720.841000",
+   "id": 62,
+   "start": 36138044,
+   "start_time": "36138.044000",
+   "tags": {
+    "title": "Chapter 55 - The Hypocrite"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 37318360,
+   "end_time": "37318.360000",
+   "id": 63,
+   "start": 36720841,
+   "start_time": "36720.841000",
+   "tags": {
+    "title": "Chapter 56 - The Traitor"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 38350394,
+   "end_time": "38350.394000",
+   "id": 64,
+   "start": 37318360,
+   "start_time": "37318.360000",
+   "tags": {
+    "title": "Chapter 57 - The Maligned Fashion Expert"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 39288828,
+   "end_time": "39288.828000",
+   "id": 65,
+   "start": 38350394,
+   "start_time": "38350.394000",
+   "tags": {
+    "title": "Chapter 58 - The Monster"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 39835077,
+   "end_time": "39835.077000",
+   "id": 66,
+   "start": 39288828,
+   "start_time": "39288.828000",
+   "tags": {
+    "title": "Chapter 59 - The Prisoner"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 40829355,
+   "end_time": "40829.355000",
+   "id": 67,
+   "start": 39835077,
+   "start_time": "39835.077000",
+   "tags": {
+    "title": "Chapter 60 - The Sorceress"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 41253583,
+   "end_time": "41253.583000",
+   "id": 68,
+   "start": 40829355,
+   "start_time": "40829.355000",
+   "tags": {
+    "title": "Chapter 61 - The Man"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 42064841,
+   "end_time": "42064.841000",
+   "id": 69,
+   "start": 41253583,
+   "start_time": "41253.583000",
+   "tags": {
+    "title": "Chapter 62 - The Hunter"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 42730649,
+   "end_time": "42730.649000",
+   "id": 70,
+   "start": 42064841,
+   "start_time": "42064.841000",
+   "tags": {
+    "title": "Chapter 63 - The Pilot"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 43587070,
+   "end_time": "43587.070000",
+   "id": 71,
+   "start": 42730649,
+   "start_time": "42730.649000",
+   "tags": {
+    "title": "Chapter 64 - The Hero"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 44146461,
+   "end_time": "44146.461000",
+   "id": 72,
+   "start": 43587070,
+   "start_time": "43587.070000",
+   "tags": {
+    "title": "Epilogue"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 44414976,
+   "end_time": "44414.976000",
+   "id": 73,
+   "start": 44146461,
+   "start_time": "44146.461000",
+   "tags": {
+    "title": "Postscript"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 44694149,
+   "end_time": "44694.149000",
+   "id": 74,
+   "start": 44414976,
+   "start_time": "44414.976000",
+   "tags": {
+    "title": "Acknowledgments"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 44797640,
+   "end_time": "44797.640000",
+   "id": 75,
+   "start": 44694149,
+   "start_time": "44694.149000",
+   "tags": {
+    "title": "About the Author and Narrator"
+   },
+   "time_base": "1/1000"
+  },
+  {
+   "end": 44832809,
+   "end_time": "44832.809000",
+   "id": 76,
+   "start": 44797640,
+   "start_time": "44797.640000",
+   "tags": {
+    "title": "Closing Credits"
+   },
+   "time_base": "1/1000"
+  }
+ ],
+ "format": {
+  "bit_rate": "63922",
+  "duration": "44832.809796",
+  "filename": "Tress of the Emerald Sea - A Cosmere Novel.m4b",
+  "format_long_name": "QuickTime / MOV",
+  "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+  "nb_programs": 0,
+  "nb_streams": 3,
+  "probe_score": 100,
+  "size": "358226243",
+  "start_time": "0.000000",
+  "tags": {
+   "BARCODE": "978-1-938570-42-1",
+   "Encoding Params": "Lavf59.34.101",
+   "LANGUAGE": "English",
+   "MEDIA": "Audiobook",
+   "PERFORMER_NAME": "Michael Kramer",
+   "PERFORMER_NAME_SORT": "Kramer, Michael",
+   "Performer": "Michael Kramer",
+   "album": "Tress of the Emerald Sea",
+   "album_artist": "Brandon Sanderson",
+   "artist": "Michael Kramer",
+   "comment": "Unabridged",
+   "compatible_brands": "isomiso2mp41",
+   "composer": "Brandon Sanderson",
+   "copyright": "Copyright © 2023 by Dragonsteel Entertainment, LLC",
+   "date": "2024",
+   "description": "The only life Tress has known on her island home in an emerald-green ocean has been a simple one, with the simple pleasures of collecting cups brought by sailors from faraway lands and listening to stories told by her friend Charlie.",
+   "encoder": "m4b-tool",
+   "genre": "Science Fiction & Fantasy/Fantasy/Action & Adventure",
+   "major_brand": "isom",
+   "media_type": "2",
+   "minor_version": "512",
+   "sort_album": "Secret Projects 1 - Tress of the Emerald Sea - A Cosmere Novel",
+   "sort_album_artist": "Sanderson, Brandon",
+   "sort_artist": "Sanderson, Brandon",
+   "sort_composer": "Sanderson, Brandon",
+   "sort_name": "Secret Projects 1 - Tress of the Emerald Sea - A Cosmere Novel",
+   "title": "Tress of the Emerald Sea - A Cosmere Novel",
+   "tool": "Lavf59.34.101"
+  }
+ },
+ "streams": [
+  {
+   "avg_frame_rate": "0/0",
+   "bit_rate": "63142",
+   "bits_per_sample": 0,
+   "channel_layout": "mono",
+   "channels": 1,
+   "codec_long_name": "AAC (Advanced Audio Coding)",
+   "codec_name": "aac",
+   "codec_tag": "0x6134706d",
+   "codec_tag_string": "mp4a",
+   "codec_type": "audio",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 1,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "44832.809796",
+   "duration_ts": 988563456,
+   "extradata_size": 2,
+   "id": "0x1",
+   "index": 0,
+   "initial_padding": 0,
+   "nb_frames": "965394",
+   "profile": "LC",
+   "r_frame_rate": "0/0",
+   "sample_fmt": "fltp",
+   "sample_rate": "22050",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "handler_name": "SoundHandler",
+    "language": "und",
+    "vendor_id": "[0][0][0][0]"
+   },
+   "time_base": "1/22050"
+  },
+  {
+   "avg_frame_rate": "0/0",
+   "bits_per_raw_sample": "8",
+   "chroma_location": "center",
+   "closed_captions": 0,
+   "codec_long_name": "Motion JPEG",
+   "codec_name": "mjpeg",
+   "codec_tag": "0x0000",
+   "codec_tag_string": "[0][0][0][0]",
+   "codec_type": "video",
+   "coded_height": 2400,
+   "coded_width": 2400,
+   "color_range": "pc",
+   "color_space": "bt470bg",
+   "display_aspect_ratio": "1:1",
+   "disposition": {
+    "attached_pic": 1,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 0,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "44832.809800",
+   "duration_ts": 4034952882,
+   "film_grain": 0,
+   "has_b_frames": 0,
+   "height": 2400,
+   "id": "0x0",
+   "index": 1,
+   "level": -99,
+   "pix_fmt": "yuvj420p",
+   "profile": "Progressive",
+   "r_frame_rate": "90000/1",
+   "refs": 1,
+   "sample_aspect_ratio": "1:1",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "time_base": "1/90000",
+   "width": 2400
+  },
+  {
+   "avg_frame_rate": "0/0",
+   "codec_long_name": "binary data",
+   "codec_name": "bin_data",
+   "codec_tag": "0x74786574",
+   "codec_tag_string": "text",
+   "codec_type": "data",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 0,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "44832.810000",
+   "duration_ts": 44832810,
+   "extradata_size": 43,
+   "id": "0x4",
+   "index": 2,
+   "nb_frames": "77",
+   "r_frame_rate": "0/0",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "creation_time": "2024-05-03T07:55:23.000000Z",
+    "language": "und"
+   },
+   "time_base": "1/1000"
+  }
+ ]
+}

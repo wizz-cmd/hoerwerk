@@ -1,0 +1,20 @@
+# Wegwerf-Image für RFC-180 Phase 4, Schritt 1 (Messung): whisper.cpp + ffmpeg, Modell per SHA-256 gepinnt.
+# Kein Teil des Dienstes; der Bau in Phase 4 übernimmt die Pins von hier, wenn die Messung trägt.
+# Übernommen: Stufe `whisper` im ../Dockerfile (Pins dort maßgeblich, dazu WHISPER_COMMIT).
+FROM ubuntu:24.04 AS bau
+RUN apt-get update && apt-get install -y --no-install-recommends build-essential cmake git ca-certificates curl \
+ && rm -rf /var/lib/apt/lists/*
+ARG WHISPER_TAG=v1.8.3
+RUN git clone --depth 1 --branch ${WHISPER_TAG} https://github.com/ggml-org/whisper.cpp /src \
+ && cmake -S /src -B /src/build -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DGGML_NATIVE=OFF \
+ && cmake --build /src/build -j4 --target whisper-cli
+ARG MODELL_SHA256=60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe
+RUN curl -fsSL -o /ggml-base.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin \
+ && echo "${MODELL_SHA256}  /ggml-base.bin" | sha256sum -c -
+
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg python3 && rm -rf /var/lib/apt/lists/*
+COPY --from=bau /src/build/bin/whisper-cli /usr/local/bin/whisper-cli
+COPY --from=bau /ggml-base.bin /modell/ggml-base.bin
+COPY messe_sprache.py /usr/local/bin/messe_sprache.py
+ENTRYPOINT ["python3", "/usr/local/bin/messe_sprache.py"]
